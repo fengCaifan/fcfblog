@@ -86,7 +86,7 @@ swiftlint有圈复杂度提示，过高的圈复杂度就需要多斟酌下代�
 
 ### **5 日志的使用**
 
-> 详情请看：[TPCmdLog日志](https://ku.baidu-int.com/knowledge/HFVrC7hq1Q/pKzJfZczuc/cmlXUWMvnp/2K-1Ew9LzKueP3)
+> 详情请看：TPCmdLog日志（xxx）
 
 - 日常复杂逻辑记得使用补充日志（TPCmdLog）。
 

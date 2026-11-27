@@ -17,7 +17,7 @@ feishu_token: "GicOdqzeBoB1UGxZTbnch603nLc"
 
 在charles的请求列表中选中需要拦截的接口，右键弹出可选项，选中Breakpoints添加断点。
 
-![图片](/images/feishu/feishu-charles-af7e84/VjB0bm9HwoVfRRxgdnkcqTvDnYf.png)
+xxx（图片已移除）
 
 完成之后，可以右键重新拉起选项，发现Breakpoints是勾选中的状态。
 
@@ -26,7 +26,7 @@ feishu_token: "GicOdqzeBoB1UGxZTbnch603nLc"
 ![图片](/images/feishu/feishu-charles-af7e84/RsmebSmLeo9bWtxH52IcjfUVnRh.png)
 
   - 在窗口上双击需要设置的接口，会弹出设置窗口，设置对应项（request或response）
-![图片](/images/feishu/feishu-charles-af7e84/PvNGb8bKOotcrhxJSHmcAW9ynWf.png)
+xxx（图片已移除）
 
 点击完成后就生效了。
 
@@ -34,7 +34,7 @@ feishu_token: "GicOdqzeBoB1UGxZTbnch603nLc"
 
 重新发起请求，如果是response就会在数据返回后，触发拦截窗口，这里就可以去编辑返回的数据。
 
-![图片](/images/feishu/feishu-charles-af7e84/VMr7bfcm8ofjzJxJMP5cL0Zzn9f.png)
+xxx（图片已移除）
 
 - 点击生效
 

@@ -39,7 +39,7 @@ UniversalLink的核心机制是基于一个思想：
         "apps": [],
         "details": [
             {
-                "appID": "RYRPKMVKDL.com.hiclub.gravity",
+                "appID": "RYRPKMVKDL.xxx",
                 "paths": [ "/line-auth/*" ]
             }
         ]
@@ -47,7 +47,7 @@ UniversalLink的核心机制是基于一个思想：
 }
 ```
 
-- 这里的appID是由团队ID和bundleID拼接而成。可参考磊哥文档：[通用链接UniversalLink](https://ku.baidu-int.com/knowledge/HFVrC7hq1Q/iki-aVkbF_/cmlXUWMvnp/7VMJW8atQwOozj)
+- 这里的appID是由团队ID和bundleID拼接而成。可参考磊哥文档：通用链接UniversalLink（xxx）
 
 - paths：则是表示app可以处理的路径。
 

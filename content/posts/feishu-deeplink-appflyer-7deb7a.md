@@ -182,7 +182,7 @@ OneLink可以做到：**用户点击onelink时能够识别设备类型，并将�
 
 [AppsFlyer 研究（三）OneLink平台归因、跳转、深度链接](https://blog.csdn.net/lizhong2008/article/details/117705767)
 
-[AppsFlyer 研究（五）延迟深度链接&客户端获取归因数据](https://blog.csdn.net/lizhong2008/article/details/117706158?spm=1001.2101.3001.6650.11&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-11-117706158-blog-117706065.235%5Ev43%5Epc_blog_bottom_relevance_base5&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-11-117706158-blog-117706065.235%5Ev43%5Epc_blog_bottom_relevance_base5&utm_relevant_index=12)
+AppsFlyer 研究（五）延迟深度链接&客户端获取归因数据（xxx）
 
 [产品经理:阳光你来实现一下分享出去的URL链接预览图片、标题和描述。 - 掘金](https://juejin.cn/post/7081462552164565006)
 

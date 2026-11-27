@@ -4,11 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack -p 2027",
-    "build": "next build",
+    "build": "next build && node scripts/sanitize-export.mjs",
     "start": "next start -p 2027",
     "lint": "next lint",
     "feishu:pull": "node scripts/feishu-sync.mjs pull",
-    "feishu:import": "node scripts/feishu-sync.mjs import"
+    "feishu:import": "node scripts/feishu-sync.mjs import",
+    "test:export-privacy": "node --test scripts/sanitize-export.test.mjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",

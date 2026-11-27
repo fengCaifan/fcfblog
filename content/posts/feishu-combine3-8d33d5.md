@@ -191,7 +191,7 @@ func loadPage(url: URL, handler: @escaping (Data?, URLResponse?, Error?) -> Void
 }
 
 let future = Future<(Data, URLResponse), Error> { promise in
-    loadPage(url: URL(string: "https:www.baidu.com")!) { data, response, error in
+    loadPage(url: URL(string: "https:www.xxx.com")!) { data, response, error in
         if let data = data, let response = response {
             promise(.success((data, response)))
         } else {
@@ -205,7 +205,7 @@ let future = Future<(Data, URLResponse), Error> { promise in
 }
 
 /*
- receive value: ((2443 bytes, <NSHTTPURLResponse: 0x600000203d60> { URL: https://www.baidu.com/ } { Status Code: 200, Headers {
+ receive value: ((2443 bytes, <NSHTTPURLResponse: 0x600000203d60> { URL: xxx } { Status Code: 200, Headers {
      "Content-Encoding" =     (
          gzip
      );
